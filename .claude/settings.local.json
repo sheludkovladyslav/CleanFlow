@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:stitchfix.design)",
+      "mcp__stitch__list_screens",
+      "mcp__stitch__get_project",
+      "mcp__stitch__list_projects",
+      "mcp__stitch__get_screen",
+      "mcp__stitch__list_design_systems",
+      "Bash(mkdir -p assets/images/stitch)",
+      "Bash(curl -L \"https://lh3.googleusercontent.com/aida/AP1WRLtfNEEFeKK_KtXJWN5ckn8UojMIq23hJHUBKYRfyWbalxeQxJmW5_8dd0XHopS64H3FpIBOA9wu3JQXXQ_97Ul3ieLlzO9cCDp4KN3hwHML8U6eGkhA04N7wVsiu6DABf0K1Ytlg1mXqMMvpbo90_259VAb9jLM2S1_D1NY0zjeAsBavY0tQrPvjZz5F0ZSrSbPuaT89HDrII8JV34_tCqtxHNuB3kY5GeZ30gyRaWW2uhrXasEfik7-A\" -o \"assets/images/stitch/clients_screen.png\")",
+      "Bash(curl -L \"https://lh3.googleusercontent.com/aida/AP1WRLtzkO28TZN7QHJF0RIHAxHo9xYwY37Hkutg9_KDXQ05iPhG04GVPV0q4vsKDsd-LwKg-S79jXdmnsBuIn-HTXSX0xZqgmMU0kJft1r21r9N9-ylTzcEBsKtwB3zmbGKDMhqJ6HlNN9lWFybe9r--KXttGFEUt0VhGvN7S5UAy8CZSqmH0Uy2RL0Uigg1W71xqOYLvCHSzh6Suy2hTc2pU3oL5pKJX9enE5mJswAzq7DRO3dCPPkckJZlQ\" -o \"assets/images/stitch/cleaning_details_screen.png\")",
+      "Bash(curl -L \"https://lh3.googleusercontent.com/aida/AP1WRLttYtOZd_o3_835rTLvDXeWpMMNo61IMZmLdl16jTNdlPFGg6W9gSwmxnn_jfJa114ANxPAjo427fzWgJJWoNb596NWauPveOS_AVLXxDMHNeh-v9xNErvxiCMJaRULv_063eRyKFP3u-kpZhpgMYceQJgSJ1KCOsicYYrTZBly6cCxl7qXQT9az4yDojRcXv07IoFp7PEzJuiKM7FoUC3D-x2myWE4koC-k5Xws3gzR-_LCpIphuB145E\" -o \"assets/images/stitch/calendar_screen.png\")",
+      "Bash(curl -L \"https://lh3.googleusercontent.com/aida/AP1WRLsm-rc5jTrZit8JWfklKa7Ctou3oBK7cOMTv2x9Svm3b6FtmCvqWtVSHMa0pFv1fbZkk-5qox7Fqio8jgT1d234cfWNbwMP1oNkpbXeApiBD_Bks0BnOfiPhJxrYou2uv7MROluy2ops-pUHwu6SyiyJvkwjkcYKcAI6Dck9oS1lsxT-xxgVriAexK9TuTMGwKrnLjy9I1tBnZksG21TL3v9o2MDo667uY9RY5AiTM0j5MchJbD6q35kIY\" -o \"assets/images/stitch/new_cleaning_screen.png\")",
+      "Bash(curl -L \"https://lh3.googleusercontent.com/aida/AP1WRLsGsLhqq0k5ovHUHwA2WsTFu34FCEpLW6aEzhT6dsAEjGzv6-wjpwWz06hobHPgTH1h1DkttkCqmYkUIjtcPRak7w8ytUbtHIH4i48SzCyIKrf9Ph_CMNHVwqyJCKjXQiGgwS0cHuIK5kWUio7eJp96cKYOUkzDGkRGfxW6Hu8YwMOeqM1hhhd_t9Sq3VLCTecaP7GLcdplj2rw5Bj1xLr_aWFyf6TpUWfrk1MCTLd6M42SWLsS5SQwtQ\" -o \"assets/images/stitch/jobs_screen.png\")",
+      "Bash(curl -L \"https://lh3.googleusercontent.com/aida/AP1WRLsYtzHHWYyFMva1HVHOqUfZq_H7NE_05sQXEWSu_rSXN-CAfnL19_N1w5DgenNy6ceZNM8VUgCi5_reukqHNPqj6WJcKFtSKhZbEakvNyZnaEjvUSHARX2CUNqjcVdL37FfNZ6P4o-FaK27zkRwiHWx58gSQAva570qluT-muF42g5OWMKw7wZc1_876O6M3is1ZZQnuiOvupGwshBhBb10RSuTkLM22vt4ulR2ZnaX4Ae1A3oTufajdrk\" -o \"assets/images/stitch/improved_calendar_screen.png\")",
+      "Bash(curl -L \"https://lh3.googleusercontent.com/aida/AP1WRLvVzsKUavEGVTZvGSlRvZc5v4zTjEULGp8CvLdrfVwjbk5X_BG_Vlu-44WnsLNCzTMk_kDa6G7RIGl5a7s2nx_rEL6run3zQwFwFvuWEiVFrvdKus9IJH3OuUuuw5Kr8b8_xvil_IWfvg4PIeVPW-Ab10lP1J2f7_D1DGqv7AAOlyDsh3FhGtVN364Q7NOkNNgwO0ljk4IpTnbtJNwYX_E4lWMBJ0kjYFS33r1GQif0pXPdJoQexK5jeTc\" -o \"assets/images/stitch/client_details_screen.png\")",
+      "Bash(curl -L \"https://lh3.googleusercontent.com/aida/AP1WRLuqtVIZHYkqUETnNm08DPiz766kNf8iNpXtefEKmHhmJpHEkv41MS-gTaP2JrprsQ4MwxcGOZK1b3e1ST9JIcOGQ-le0zCnoFbzwouWmGgH2QTFS0_0BlKF4Shmj_42z69kJDRaX6anFXYM7lXG_fLyyY4FeWtC2IM9Wudjsoh3qJWNjMtGyXWpJeHLzXV_71t-oOC3NQ1yPL-CaLT9dYnqCVXzWphTwlRge7sLMnegLExW98OLAV9aBZ4\" -o \"assets/images/stitch/money_dashboard_screen.png\")"
+    ],
+    "additionalDirectories": [
+      "/Users/vladislavseludko/Documents/CleanFlow/CleanFlowBusinessManagementApp/assets/images"
+    ]
+  }
+}

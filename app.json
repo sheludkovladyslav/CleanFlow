@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "cleanflow-business-management-app",
+    "slug": "cleanflow-business-management-app",
+    "version": "1.0.0",
+    "sdkVersion": "51.0.0",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "ios": {
+      "bundleIdentifier": "com.vlad.cleanflow"
+    }
+  }
+}
